@@ -1,0 +1,24 @@
+﻿Pos.;Modelo;Total / 100;Lógica / 15;Código / 15;Português / 15;Matem. / 10;Brasil / 10;Leitura / 10;Instruções / 10;Evidência / 10;Ciência / 5;Página
+1;Super-Carangas 4B;73;5;11;12;5;8;9;8;10;5;https://huggingface.co/Carangueijo-Labs/Super-Carangas-4B
+2;BRaia 4B v9;72;8;11;13;3;9;8;6;9;5;https://huggingface.co/BRaia-Startup/BRaia-4B-v9
+2;S5-nano;72;6;10;14;3;9;10;6;9;5;https://huggingface.co/maritaca-ai/S5-nano
+4;Lumi 4B;71;9;10;11;5;9;9;5;10;3;https://huggingface.co/ceia-research/lumi-4b
+5;Gargantua 2;64;10;9;11;3;5;9;6;6;5;https://huggingface.co/Mast-LLM/Gargantua-2
+5;Tucano2 Qwen 1,5B;64;9;10;10;4;5;8;4;9;5;https://huggingface.co/ayodkay/tucano2-qwen-1.5b-instruct-Q4_K_M
+7;GAIA 4B;59;3;9;11;4;8;7;4;9;4;https://huggingface.co/CEIA-UFG/Gemma-3-Gaia-PT-BR-4b-it
+8;Amadeus-Verbo FI 1,5B;57;11;10;6;3;6;6;5;7;3;https://huggingface.co/amadeusai/Amadeus-Verbo-FI-Qwen2.5-1.5B-PT-BR-Instruct
+8;Guará 0,8B;57;8;9;8;4;6;5;5;8;4;https://huggingface.co/ai-eldorado/guara-0.8B
+8;Tucano3 4B Instruct;57;4;7;10;4;10;6;3;8;5;https://huggingface.co/Polygl0t/Tucano3-4B-Instruct
+11;Carangas 0,8B;53;5;9;6;5;6;6;6;7;3;https://huggingface.co/Carangueijo-Labs/Carangas-0.8B-GGUF
+12;LFM3 1,7B BR;47;3;8;10;2;6;6;4;5;3;https://huggingface.co/fabriciocarraro/LFM3-1.7B-BR
+13;Tucano3 0,5B Instruct;42;5;8;6;1;5;6;5;4;2;https://huggingface.co/Polygl0t/Tucano3-0.5B-Instruct-GGUF
+14;Tucano3 1,5B Instruct;34;4;7;5;3;7;3;2;2;1;https://huggingface.co/Polygl0t/Tucano3-1.5B-Instruct-GGUF
+15;Amadeus-Verbo FI 0,5B;32;7;4;1;3;4;5;3;3;2;https://huggingface.co/mradermacher/Amadeus-Verbo-FI-Qwen2.5-0.5B-PT-BR-Instruct-GGUF
+16;Curió 1,1B;27;1;7;5;3;3;3;1;3;1;https://huggingface.co/mradermacher/Curio-1.1b-GGUF
+16;Pascal Mini Base;27;2;1;4;2;5;3;2;5;3;https://huggingface.co/aspaslabs/pascal-mini-base
+18;Mangaba Nano 1M;25;1;6;4;3;3;3;1;3;1;https://huggingface.co/mangaba-ai/Mangaba-Nano-1M
+19;llama-khaos 0,1B;24;0;5;5;3;3;3;1;3;1;https://huggingface.co/KhaoticMind/llama-khaos-0.1-br-base
+20;IPORÉ 1,6B;23;2;7;6;2;2;1;2;0;1;https://huggingface.co/warenterprise/WARMIND-IPORE-1.6B
+20;Manacá 1B Base;23;5;4;5;1;2;2;2;1;1;https://huggingface.co/AIInstituteLNCC/manaca-1b-base
+22;NBR 1B Instruct;22;6;3;4;1;1;3;2;2;0;https://huggingface.co/mradermacher/nbr-1b-instruct-GGUF
+23;Mangaba Base 91M;20;2;2;5;2;3;2;1;1;2;https://huggingface.co/mangaba-ai/Mangaba-Base-91M

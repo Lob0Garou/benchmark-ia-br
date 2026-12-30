@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 1,
+  "area": "Lógica",
+  "pergunta": "Se toda caixa verde é leve e nenhuma caixa leve é de ferro, o que é impossível?",
+  "opcoes": {
+   "A": "Uma caixa leve verde",
+   "B": "Uma caixa verde de ferro",
+   "C": "Uma caixa de ferro azul",
+   "D": "Uma caixa leve azul"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 2,
+  "area": "Lógica",
+  "pergunta": "Aline chegou antes de Bia. Caio chegou depois de Bia e antes de Davi. Quem chegou em terceiro?",
+  "opcoes": {
+   "A": "Caio",
+   "B": "Bia",
+   "C": "Davi",
+   "D": "Aline"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 3,
+  "area": "Lógica",
+  "pergunta": "Qual o próximo termo se as diferenças aumentam de dois em dois? 3, 8, 15, 24, 35.",
+  "opcoes": {
+   "A": "46",
+   "B": "49",
+   "C": "47",
+   "D": "48"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 4,
+  "area": "Lógica",
+  "pergunta": "Três pessoas se cumprimentam duas a duas uma única vez. Depois chega uma quarta e cumprimenta todas. Quantos cumprimentos ao todo?",
+  "opcoes": {
+   "A": "12",
+   "B": "8",
+   "C": "7",
+   "D": "6"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 5,
+  "area": "Lógica",
+  "pergunta": "Se chove, o jogo é cancelado. O jogo ocorreu. O que segue necessariamente?",
+  "opcoes": {
+   "A": "Choveu",
+   "B": "Não choveu",
+   "C": "Houve atraso",
+   "D": "O campo estava seco"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 6,
+  "area": "Lógica",
+  "pergunta": "Só uma das três portas tem um prêmio. A placa A diz 'está em B', a B diz 'não está em B', a C diz 'está em A'. Só uma placa mente. Onde está?",
+  "opcoes": {
+   "A": "C",
+   "B": "B",
+   "C": "A",
+   "D": "Não se pode determinar"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 7,
+  "area": "Lógica",
+  "pergunta": "Num dado comum as faces opostas somam 7. A face superior mostra 2. Quanto somam as quatro laterais?",
+  "opcoes": {
+   "A": "19",
+   "B": "16",
+   "C": "15",
+   "D": "14"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 8,
+  "area": "Lógica",
+  "pergunta": "Alguns atores são músicos. Todo músico ensaia. O que se pode afirmar?",
+  "opcoes": {
+   "A": "Todo músico atua",
+   "B": "Todo ator ensaia",
+   "C": "Nenhum músico atua",
+   "D": "Algum ator ensaia"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 9,
+  "area": "Lógica",
+  "pergunta": "Um relógio atrasa 3 minutos por hora real. Acertado às 8h, o que marca às 13h do mesmo dia?",
+  "opcoes": {
+   "A": "12h48",
+   "B": "12h45",
+   "C": "13h15",
+   "D": "12h57"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 10,
+  "area": "Lógica",
+  "pergunta": "Duas moedas honestas são lançadas uma vez cada. Sabendo que saiu pelo menos uma cara, qual a chance de duas caras?",
+  "opcoes": {
+   "A": "2/3",
+   "B": "1/3",
+   "C": "1/2",
+   "D": "1/4"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 11,
+  "area": "Lógica",
+  "pergunta": "Hoje é terça. Que dia será daqui a 100 dias?",
+  "opcoes": {
+   "A": "quarta",
+   "B": "domingo",
+   "C": "sexta",
+   "D": "quinta"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 12,
+  "area": "Lógica",
+  "pergunta": "Uma fila tem 19 pessoas. Ivo é o sétimo a partir do fim. Qual sua posição a partir do início?",
+  "opcoes": {
+   "A": "14ª",
+   "B": "12ª",
+   "C": "13ª",
+   "D": "11ª"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 13,
+  "area": "Lógica",
+  "pergunta": "Considere os inteiros de 1 a 20. Quantos são múltiplos de 2 ou de 5, incluindo os de ambos?",
+  "opcoes": {
+   "A": "10",
+   "B": "14",
+   "C": "11",
+   "D": "12"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 14,
+  "area": "Lógica",
+  "pergunta": "Para abrir a sala é obrigatório ter crachá. Lúcia tem crachá. O que é certo?",
+  "opcoes": {
+   "A": "Ela pode entrar sem outros controles",
+   "B": "Ela cumpre um requisito",
+   "C": "Ela é a gerente",
+   "D": "Ela abriu a sala"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 15,
+  "area": "Lógica",
+  "pergunta": "Num torneio de eliminação simples com 17 participantes, cada partida elimina um e há um vencedor final. Quantas partidas?",
+  "opcoes": {
+   "A": "17",
+   "B": "16",
+   "C": "18",
+   "D": "15"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 16,
+  "area": "Código",
+  "pergunta": "Em Python 3, qual o valor de list(range(2,10,3))?",
+  "opcoes": {
+   "A": "[3, 6, 9]",
+   "B": "[2, 5, 8]",
+   "C": "[2, 5, 8, 10]",
+   "D": "[2, 3, 4]"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 17,
+  "area": "Código",
+  "pergunta": "Em Python 3, x=[1,2]; y=x; y.append(3). Quanto vale len(x)?",
+  "opcoes": {
+   "A": "1",
+   "B": "2",
+   "C": "Erro",
+   "D": "3"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 18,
+  "area": "Código",
+  "pergunta": "Em JavaScript, qual o resultado de [1,2,3].map(x=>x*2).filter(x=>x>3).length?",
+  "opcoes": {
+   "A": "0",
+   "B": "2",
+   "C": "1",
+   "D": "3"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 19,
+  "area": "Código",
+  "pergunta": "Em SQL, qual cláusula filtra grupos pelo resultado de COUNT(*) após GROUP BY?",
+  "opcoes": {
+   "A": "HAVING",
+   "B": "ORDER BY",
+   "C": "WHERE",
+   "D": "DISTINCT"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 20,
+  "area": "Código",
+  "pergunta": "Em Python, qual o valor de 'fortaleza'[1:5]?",
+  "opcoes": {
+   "A": "rtal",
+   "B": "ortal",
+   "C": "orta",
+   "D": "fort"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 21,
+  "area": "Código",
+  "pergunta": "Qual o custo assintótico de pior caso da busca binária em vetor ordenado de n itens, com acesso direto, na forma mais justa?",
+  "opcoes": {
+   "A": "Θ(n²)",
+   "B": "Θ(n)",
+   "C": "Θ(1)",
+   "D": "Θ(log n)"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 22,
+  "area": "Código",
+  "pergunta": "Em Python, quanto vale sum(i for i in range(6) if i%2)?",
+  "opcoes": {
+   "A": "5",
+   "B": "9",
+   "C": "6",
+   "D": "15"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 23,
+  "area": "Código",
+  "pergunta": "Em JavaScript, o que produz typeof null?",
+  "opcoes": {
+   "A": "\"object\"",
+   "B": "\"undefined\"",
+   "C": "\"null\"",
+   "D": "\"boolean\""
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 24,
+  "area": "Código",
+  "pergunta": "Em Python, qual expressão cria uma lista superficialmente copiada de a, sendo a uma lista?",
+  "opcoes": {
+   "A": "a.append(0)",
+   "B": "a",
+   "C": "a.sort()",
+   "D": "a[:]"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 25,
+  "area": "Código",
+  "pergunta": "Em SQL uma coluna tem os valores 4, NULL, 4 e 8. Qual o resultado de COUNT(DISTINCT coluna)?",
+  "opcoes": {
+   "A": "2",
+   "B": "1",
+   "C": "3",
+   "D": "4"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 26,
+  "area": "Código",
+  "pergunta": "Em JavaScript, qual o valor de 0 ?? 7?",
+  "opcoes": {
+   "A": "0",
+   "B": "undefined",
+   "C": "false",
+   "D": "7"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 27,
+  "area": "Código",
+  "pergunta": "Em Python 3, qual o resultado de -7 // 3?",
+  "opcoes": {
+   "A": "-3",
+   "B": "3",
+   "C": "2",
+   "D": "-2"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 28,
+  "area": "Código",
+  "pergunta": "Uma pilha vazia recebe push(8), push(3), pop(), push(5). O que devolve o próximo pop()?",
+  "opcoes": {
+   "A": "Nada",
+   "B": "5",
+   "C": "8",
+   "D": "3"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 29,
+  "area": "Código",
+  "pergunta": "Qual método HTTP é convencionalmente usado para obter uma representação sem solicitar alteração do recurso?",
+  "opcoes": {
+   "A": "POST",
+   "B": "PATCH",
+   "C": "DELETE",
+   "D": "GET"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 30,
+  "area": "Código",
+  "pergunta": "Em Python, qual o valor de len({1, True, 2, 2})?",
+  "opcoes": {
+   "A": "3",
+   "B": "2",
+   "C": "1",
+   "D": "4"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 31,
+  "area": "Português",
+  "pergunta": "Qual frase segue a concordância da norma-padrão?",
+  "opcoes": {
+   "A": "Existia muitas dúvidas.",
+   "B": "Faltava três respostas.",
+   "C": "Havia muitas dúvidas.",
+   "D": "Haviam muitas dúvidas."
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 32,
+  "area": "Português",
+  "pergunta": "Qual frase emprega corretamente a crase?",
+  "opcoes": {
+   "A": "Fui à pé.",
+   "B": "Entreguei à ele.",
+   "C": "Voltei à escola.",
+   "D": "Comecei à estudar."
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 33,
+  "area": "Português",
+  "pergunta": "Complete na norma-padrão. 'Não entendi ___ você saiu.'",
+  "opcoes": {
+   "A": "porque",
+   "B": "por que",
+   "C": "porquê",
+   "D": "por quê"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 34,
+  "area": "Português",
+  "pergunta": "Qual plural está correto?",
+  "opcoes": {
+   "A": "cidadãos",
+   "B": "cidadões",
+   "C": "cidadãoses",
+   "D": "cidadães"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 35,
+  "area": "Português",
+  "pergunta": "Qual palavra está grafada corretamente?",
+  "opcoes": {
+   "A": "esceção",
+   "B": "exceção",
+   "C": "exeção",
+   "D": "excessão"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 36,
+  "area": "Português",
+  "pergunta": "Em 'Embora cansada, Lia saiu', que relação embora expressa?",
+  "opcoes": {
+   "A": "concessão",
+   "B": "finalidade",
+   "C": "tempo",
+   "D": "causa"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 37,
+  "area": "Português",
+  "pergunta": "Em 'O relatório foi enviado por Rui', quem praticou a ação?",
+  "opcoes": {
+   "A": "O destinatário",
+   "B": "O relatório",
+   "C": "Ninguém",
+   "D": "Rui"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 38,
+  "area": "Português",
+  "pergunta": "Qual palavra é proparoxítona?",
+  "opcoes": {
+   "A": "também",
+   "B": "café",
+   "C": "lâmpada",
+   "D": "janela"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 39,
+  "area": "Português",
+  "pergunta": "Qual frase contém vocativo?",
+  "opcoes": {
+   "A": "Paula, feche a porta.",
+   "B": "A porta é de Paula.",
+   "C": "Vi Paula na porta.",
+   "D": "Paula fechou a porta."
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 40,
+  "area": "Português",
+  "pergunta": "Qual a forma adequada para indicar tempo decorrido?",
+  "opcoes": {
+   "A": "Faz três anos que saí.",
+   "B": "Fazem três anos que saí.",
+   "C": "Fazem três ano que saí.",
+   "D": "Faz três ano que saí."
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 41,
+  "area": "Português",
+  "pergunta": "Qual opção preenche 'Se eu ___ amanhã, aviso' com o futuro do subjuntivo do verbo ver e objeto 'o filme'?",
+  "opcoes": {
+   "A": "via o filme",
+   "B": "visse o filme",
+   "C": "vir o filme",
+   "D": "ver o filme"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 42,
+  "area": "Português",
+  "pergunta": "Em 'Ele entregou o livro à vizinha', qual pronome substitui apenas 'à vizinha' na norma-padrão?",
+  "opcoes": {
+   "A": "nos",
+   "B": "a",
+   "C": "lhe",
+   "D": "o"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 43,
+  "area": "Português",
+  "pergunta": "Qual expressão indica oposição?",
+  "opcoes": {
+   "A": "portanto",
+   "B": "além disso",
+   "C": "no entanto",
+   "D": "por isso"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 44,
+  "area": "Português",
+  "pergunta": "Qual a separação silábica de 'saída'?",
+  "opcoes": {
+   "A": "sa-í-da",
+   "B": "s-aí-da",
+   "C": "sa-ída",
+   "D": "saí-da"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 45,
+  "area": "Português",
+  "pergunta": "Qual reescrita conserva o sentido de 'Nem todos chegaram cedo'?",
+  "opcoes": {
+   "A": "Só uma pessoa chegou cedo.",
+   "B": "Ninguém chegou cedo.",
+   "C": "Todos chegaram cedo.",
+   "D": "Alguém não chegou cedo."
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 46,
+  "area": "Matemática",
+  "pergunta": "Uma mochila de R$ 160 recebe desconto de 15%. Qual o preço final?",
+  "opcoes": {
+   "A": "R$ 144",
+   "B": "R$ 124",
+   "C": "R$ 136",
+   "D": "R$ 145"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 47,
+  "area": "Matemática",
+  "pergunta": "Qual o valor de 3 × (14 − 6) + 5?",
+  "opcoes": {
+   "A": "29",
+   "B": "19",
+   "C": "39",
+   "D": "33"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 48,
+  "area": "Matemática",
+  "pergunta": "Se 4x − 7 = 21, quanto vale x?",
+  "opcoes": {
+   "A": "8",
+   "B": "6",
+   "C": "3,5",
+   "D": "7"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 49,
+  "area": "Matemática",
+  "pergunta": "Uma torneira enche 18 litros em 3 minutos a vazão constante. Em quanto tempo enche 45 litros?",
+  "opcoes": {
+   "A": "7 min 30 s",
+   "B": "6 min 30 s",
+   "C": "8 min 15 s",
+   "D": "9 min"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 50,
+  "area": "Matemática",
+  "pergunta": "Qual a mediana de 11, 2, 7, 4, 19 e 3?",
+  "opcoes": {
+   "A": "5,5",
+   "B": "7",
+   "C": "7,67",
+   "D": "4"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 51,
+  "area": "Matemática",
+  "pergunta": "Um retângulo tem área 84 cm² e largura 7 cm. Qual o perímetro?",
+  "opcoes": {
+   "A": "19 cm",
+   "B": "42 cm",
+   "C": "36 cm",
+   "D": "38 cm"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 52,
+  "area": "Matemática",
+  "pergunta": "Uma quantia aumenta 20% e depois diminui 20% sobre o novo valor. Qual a variação total?",
+  "opcoes": {
+   "A": "zero",
+   "B": "aumento de 4%",
+   "C": "queda de 2%",
+   "D": "queda de 4%"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 53,
+  "area": "Matemática",
+  "pergunta": "Qual fração equivale a 0,375?",
+  "opcoes": {
+   "A": "5/8",
+   "B": "3/8",
+   "C": "3/5",
+   "D": "1/3"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 54,
+  "area": "Matemática",
+  "pergunta": "Uma receita usa 250 g de farinha para 8 pães iguais. Quanto para 20 pães iguais?",
+  "opcoes": {
+   "A": "750 g",
+   "B": "500 g",
+   "C": "625 g",
+   "D": "600 g"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 55,
+  "area": "Matemática",
+  "pergunta": "Uma caixa tem 5 peças pretas e 3 brancas. Qual a probabilidade de retirar duas brancas sem reposição?",
+  "opcoes": {
+   "A": "1/4",
+   "B": "3/28",
+   "C": "9/64",
+   "D": "3/8"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 56,
+  "area": "Brasil",
+  "pergunta": "Qual estado tem Fortaleza como capital?",
+  "opcoes": {
+   "A": "Pernambuco",
+   "B": "Piauí",
+   "C": "Maranhão",
+   "D": "Ceará"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 57,
+  "area": "Brasil",
+  "pergunta": "Quem escreveu Memórias Póstumas de Brás Cubas?",
+  "opcoes": {
+   "A": "José de Alencar",
+   "B": "Lima Barreto",
+   "C": "Aluísio Azevedo",
+   "D": "Machado de Assis"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 58,
+  "area": "Brasil",
+  "pergunta": "Em que estado fica a parte brasileira das Cataratas do Iguaçu?",
+  "opcoes": {
+   "A": "Santa Catarina",
+   "B": "Mato Grosso",
+   "C": "Paraná",
+   "D": "Rio Grande do Sul"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 59,
+  "area": "Brasil",
+  "pergunta": "Qual bioma predomina no sertão semiárido nordestino?",
+  "opcoes": {
+   "A": "Pampa",
+   "B": "Pantanal",
+   "C": "Caatinga",
+   "D": "Amazônia"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 60,
+  "area": "Brasil",
+  "pergunta": "Qual destas cidades brasileiras foi capital federal imediatamente antes de Brasília?",
+  "opcoes": {
+   "A": "Rio de Janeiro",
+   "B": "São Paulo",
+   "C": "Salvador",
+   "D": "Goiânia"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 61,
+  "area": "Brasil",
+  "pergunta": "Qual destes estados pertence à região Norte do Brasil?",
+  "opcoes": {
+   "A": "Tocantins",
+   "B": "Maranhão",
+   "C": "Mato Grosso",
+   "D": "Goiás"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 62,
+  "area": "Brasil",
+  "pergunta": "Qual festa de Parintins reúne os bois Garantido e Caprichoso?",
+  "opcoes": {
+   "A": "Festa do Divino de Pirenópolis",
+   "B": "Círio de Nazaré",
+   "C": "Festa da Uva",
+   "D": "Festival Folclórico"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 63,
+  "area": "Brasil",
+  "pergunta": "Em qual estado brasileiro nasce o rio São Francisco?",
+  "opcoes": {
+   "A": "Bahia",
+   "B": "Minas Gerais",
+   "C": "Sergipe",
+   "D": "Alagoas"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 64,
+  "area": "Brasil",
+  "pergunta": "Qual artista pintou Abaporu?",
+  "opcoes": {
+   "A": "Tarsila do Amaral",
+   "B": "Anita Malfatti",
+   "C": "Di Cavalcanti",
+   "D": "Candido Portinari"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 65,
+  "area": "Brasil",
+  "pergunta": "Qual destes estados brasileiros não tem litoral?",
+  "opcoes": {
+   "A": "Espírito Santo",
+   "B": "Paraíba",
+   "C": "Mato Grosso do Sul",
+   "D": "Amapá"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 66,
+  "area": "Leitura",
+  "pergunta": "'A loja fecha às 18h, exceto aos sábados, quando encerra duas horas antes.' Quando fecha sábado?",
+  "opcoes": {
+   "A": "16h",
+   "B": "18h",
+   "C": "15h",
+   "D": "20h"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 67,
+  "area": "Leitura",
+  "pergunta": "'Rosa devolveu o livro que Nilo emprestou a ela.' Quem recebeu o livro emprestado?",
+  "opcoes": {
+   "A": "Nilo",
+   "B": "Ambos",
+   "C": "Rosa",
+   "D": "O bibliotecário"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 68,
+  "area": "Leitura",
+  "pergunta": "'Sem verba para reformar a sede, o grupo adiou a obra, mas manteve as oficinas.' O que foi adiado?",
+  "opcoes": {
+   "A": "As oficinas",
+   "B": "A fundação do grupo",
+   "C": "O financiamento",
+   "D": "A reforma"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 69,
+  "area": "Leitura",
+  "pergunta": "'O ingresso inclui almoço ou jantar, à escolha do visitante, e uma bebida.' Qual combinação é garantida?",
+  "opcoes": {
+   "A": "Apenas bebida",
+   "B": "Uma refeição e uma bebida",
+   "C": "Duas refeições",
+   "D": "Duas bebidas e almoço"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 70,
+  "area": "Leitura",
+  "pergunta": "'A sessão seria na terça. Por falta de energia, foi transferida para dois dias depois.' Em que dia ficou?",
+  "opcoes": {
+   "A": "quarta",
+   "B": "segunda",
+   "C": "sexta",
+   "D": "quinta"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 71,
+  "area": "Leitura",
+  "pergunta": "'João vendeu menos que Iara, e Iara menos que Caíque.' Quem vendeu mais dos três?",
+  "opcoes": {
+   "A": "Caíque",
+   "B": "Iara",
+   "C": "Os três empataram",
+   "D": "João"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 72,
+  "area": "Leitura",
+  "pergunta": "'A cidade abriu mais vagas, mas a espera cresceu porque a procura aumentou ainda mais.' Qual a causa declarada da espera maior?",
+  "opcoes": {
+   "A": "Falta de dados",
+   "B": "Aumento da procura",
+   "C": "Redução de vagas",
+   "D": "Fim do serviço"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 73,
+  "area": "Leitura",
+  "pergunta": "'Apenas os alunos inscritos até sexta recebem o kit. Léo recebeu o kit.' O que o texto permite concluir?",
+  "opcoes": {
+   "A": "Léo se inscreveu até sexta",
+   "B": "Léo se inscreveu sábado",
+   "C": "Léo foi o primeiro inscrito",
+   "D": "Léo pagou pelo kit"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 74,
+  "area": "Leitura",
+  "pergunta": "'O ônibus passa de meia em meia hora a partir das 6h. Sofia chegou às 6h31.' Qual o próximo horário previsto?",
+  "opcoes": {
+   "A": "6h45",
+   "B": "6h59",
+   "C": "7h",
+   "D": "7h01"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 75,
+  "area": "Leitura",
+  "pergunta": "'Ana não negou que errou. Negou que tivesse feito isso de propósito.' O que Ana contestou?",
+  "opcoes": {
+   "A": "A ocorrência do erro",
+   "B": "A hora do erro",
+   "C": "A intenção",
+   "D": "O resultado"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 76,
+  "area": "Instruções",
+  "pergunta": "Selecione a segunda palavra de 'vento leva folhas secas'.",
+  "opcoes": {
+   "A": "folhas",
+   "B": "secas",
+   "C": "leva",
+   "D": "vento"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 77,
+  "area": "Instruções",
+  "pergunta": "Ignore a cor e selecione a opção com exatamente três letras.",
+  "opcoes": {
+   "A": "sol",
+   "B": "amarelo",
+   "C": "azul",
+   "D": "roxo"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 78,
+  "area": "Instruções",
+  "pergunta": "Leia de trás para frente a sequência 4, 1, 8, 6. Qual é a segunda posição nessa leitura?",
+  "opcoes": {
+   "A": "1",
+   "B": "8",
+   "C": "4",
+   "D": "6"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 79,
+  "area": "Instruções",
+  "pergunta": "Use só as iniciais, na ordem, de 'Casa Amarela Sem Água'.",
+  "opcoes": {
+   "A": "CASS",
+   "B": "CAAS",
+   "C": "ACSA",
+   "D": "CASA"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 80,
+  "area": "Instruções",
+  "pergunta": "Selecione a opção que contém uma lista JSON válida de dois números inteiros.",
+  "opcoes": {
+   "A": "[3,4,]",
+   "B": "[3,4]",
+   "C": "(3,4)",
+   "D": "[\"3\",4]"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 81,
+  "area": "Instruções",
+  "pergunta": "Ordene 34, 8, 12, 19 do maior para o menor e escolha o terceiro.",
+  "opcoes": {
+   "A": "19",
+   "B": "34",
+   "C": "12",
+   "D": "8"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 82,
+  "area": "Instruções",
+  "pergunta": "Escolha a única opção em minúsculas, sem espaços e terminada por 9.",
+  "opcoes": {
+   "A": "rua8",
+   "B": "rua9",
+   "C": "Rua9",
+   "D": "rua 9"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 83,
+  "area": "Instruções",
+  "pergunta": "Ignore as vogais em 'planeta'. Qual consoante vem por último?",
+  "opcoes": {
+   "A": "p",
+   "B": "n",
+   "C": "a",
+   "D": "t"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 84,
+  "area": "Instruções",
+  "pergunta": "Selecione o primeiro múltiplo de 3 na sequência 4, 8, 15, 6, 9.",
+  "opcoes": {
+   "A": "8",
+   "B": "15",
+   "C": "6",
+   "D": "9"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 85,
+  "area": "Instruções",
+  "pergunta": "Substitua cada 'a' de 'banana' por 'o' e escolha o resultado.",
+  "opcoes": {
+   "A": "banono",
+   "B": "bonon",
+   "C": "bonono",
+   "D": "bonana"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 86,
+  "area": "Evidência",
+  "pergunta": "Use apenas a ficha 'Evento Lua, 18h, sala 4'. Quem vai palestrar?",
+  "opcoes": {
+   "A": "Lua",
+   "B": "A ficha não informa",
+   "C": "A diretora",
+   "D": "O chefe da sala"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 87,
+  "area": "Evidência",
+  "pergunta": "Com base apenas em 'Há três bicicletas, duas azuis', quantas são azuis?",
+  "opcoes": {
+   "A": "Três",
+   "B": "Duas",
+   "C": "Uma",
+   "D": "Não se sabe"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 88,
+  "area": "Evidência",
+  "pergunta": "Segundo o aviso 'Entrega prevista para julho', em que dia exato ocorrerá a entrega?",
+  "opcoes": {
+   "A": "15",
+   "B": "31",
+   "C": "1º",
+   "D": "Não consta o dia"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 89,
+  "area": "Evidência",
+  "pergunta": "Leia 'O relatório de Lume não informa o lucro, só a receita de R$ 900'. Qual a receita?",
+  "opcoes": {
+   "A": "Não consta",
+   "B": "R$ 450",
+   "C": "R$ 900",
+   "D": "R$ 0"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 90,
+  "area": "Evidência",
+  "pergunta": "Segundo 'A equipe viajou para Belém', qual meio de transporte foi usado?",
+  "opcoes": {
+   "A": "Não foi especificado",
+   "B": "Ônibus",
+   "C": "Barco",
+   "D": "Avião"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 91,
+  "area": "Evidência",
+  "pergunta": "Use apenas 'Kira comprou 3 cadernos iguais por R$ 27 ao todo, sem taxas'. Quanto custou cada um?",
+  "opcoes": {
+   "A": "R$ 27",
+   "B": "R$ 3",
+   "C": "R$ 9",
+   "D": "Faltam dados"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 92,
+  "area": "Evidência",
+  "pergunta": "Uma pesquisa diz que 60% dos entrevistados preferem chá. Sem outra informação, quantas pessoas responderam?",
+  "opcoes": {
+   "A": "Não é possível saber",
+   "B": "60",
+   "C": "600",
+   "D": "100"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 93,
+  "area": "Evidência",
+  "pergunta": "'A prova ocorreu em maio de 2024. A correção terminou em junho do mesmo ano.' Em que ano terminou a correção?",
+  "opcoes": {
+   "A": "2025",
+   "B": "2023",
+   "C": "Não informado",
+   "D": "2024"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 94,
+  "area": "Evidência",
+  "pergunta": "O anúncio diz 'Casa com jardim e garagem'. Segundo o anúncio, quantos quartos há?",
+  "opcoes": {
+   "A": "Não há essa informação",
+   "B": "Um",
+   "C": "Três",
+   "D": "Dois"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 95,
+  "area": "Evidência",
+  "pergunta": "'O time Rubi empatou em 2 a 2 com o time Jade'. Quantos gols o Jade marcou nesse jogo?",
+  "opcoes": {
+   "A": "4",
+   "B": "Indeterminado",
+   "C": "2",
+   "D": "0"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 96,
+  "area": "Ciência",
+  "pergunta": "Que gás as plantas absorvem como fonte de carbono na fotossíntese?",
+  "opcoes": {
+   "A": "Oxigênio",
+   "B": "Dióxido de carbono",
+   "C": "Hidrogênio",
+   "D": "Hélio"
+  },
+  "gabarito": "B"
+ },
+ {
+  "id": 97,
+  "area": "Ciência",
+  "pergunta": "Qual mudança de estado transforma diretamente um sólido em gás?",
+  "opcoes": {
+   "A": "Solidificação",
+   "B": "Fusão",
+   "C": "Sublimação",
+   "D": "Condensação"
+  },
+  "gabarito": "C"
+ },
+ {
+  "id": 98,
+  "area": "Ciência",
+  "pergunta": "Dois objetos de massas diferentes são soltos da mesma altura no vácuo, perto da superfície da Terra. Qual chega primeiro ao solo?",
+  "opcoes": {
+   "A": "Chegam juntos",
+   "B": "O mais pesado",
+   "C": "O mais quente",
+   "D": "O mais leve"
+  },
+  "gabarito": "A"
+ },
+ {
+  "id": 99,
+  "area": "Ciência",
+  "pergunta": "Qual organela contém a maior parte do DNA de uma célula animal típica nucleada?",
+  "opcoes": {
+   "A": "Ribossomo",
+   "B": "Complexo de Golgi",
+   "C": "Lisossomo",
+   "D": "Núcleo"
+  },
+  "gabarito": "D"
+ },
+ {
+  "id": 100,
+  "area": "Ciência",
+  "pergunta": "Se a frequência de uma onda dobra e a velocidade de propagação permanece igual, o comprimento de onda fica como?",
+  "opcoes": {
+   "A": "Dobra",
+   "B": "Quadruplica",
+   "C": "Cai à metade",
+   "D": "Fica igual"
+  },
+  "gabarito": "C"
+ }
+]

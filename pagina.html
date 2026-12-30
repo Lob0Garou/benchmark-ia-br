@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>23 IAs brasileiras na mesma prova | Yuri Queiroz</title><meta name=description content="Explore as 100 questões, as respostas de 23 modelos em duas rodadas e os erros por área. Benchmark independente de Yuri Queiroz.">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:0 5% 90px;background:#f8f7f2;color:#172624;font:17px/1.5 system-ui}nav,.line{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}nav{padding:26px 0;border-bottom:1px solid #aab4aa}a{color:#006551;text-underline-offset:4px}h1,h2{letter-spacing:-.055em;line-height:1.02;margin:.4em 0}h1{font-size:clamp(48px,7vw,86px)}h2{font-size:clamp(32px,4vw,48px)}p{max-width:740px}small,.over{font:600 13px/1.5 monospace;color:#42605a}.over{margin-top:52px;text-transform:uppercase;letter-spacing:.07em}section{margin-top:52px}button,select,input{font:inherit;border:1px solid #a5b5ae;background:white;color:inherit;padding:10px;border-radius:7px;max-width:100%}button{cursor:pointer}button:hover,button:focus{background:#d1f5de}label{font-size:14px;font-weight:600}select,input{display:block;width:100%;margin-top:5px}.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr))}.bar{display:grid;grid-template-columns:26px minmax(120px,1fr) 40% 38px;gap:10px;align-items:center;text-align:left;width:100%;border:0;border-top:1px solid #ccd4ce;border-radius:0;background:none;padding:12px 0}.bar i{display:block;height:14px;background:#dbe5dd}.bar em{display:block;height:100%;background:#007258}.bar strong{text-align:right}.panel{background:#123a33;color:white;padding:24px;margin:22px 0;border-radius:12px}.panel a{color:#bdf7dc}.panel b{display:block;font-size:33px;color:#bdf7dc}article,details{padding:22px;margin:12px 0;background:white;border:1px solid #d7dfd9;border-radius:9px}summary{cursor:pointer;font-weight:bold}.ok,.bad{padding:9px;margin:5px 0;border-radius:5px}.ok{background:#def5e6;color:#005534}.bad{background:#fff0ea;color:#913619}h3{font-size:19px}li{padding:4px}code{white-space:pre-wrap}#consulta{scroll-margin-top:22px}@media(max-width:620px){.bar{grid-template-columns:22px 1fr 22% 30px;font-size:14px;gap:5px}.panel .grid{grid-template-columns:1fr 1fr}article{padding:14px}}
+</style>
+<nav><a href="/">Yuri Queiroz</a><a href="#consulta">Ver questões</a><a href="#metodo">Método</a><a href="https://github.com/Lob0Garou/benchmark-ia-br">GitHub ↗</a></nav>
+<div class=over>Teste independente &nbsp; / &nbsp; 28 dez 2026</div>
+<h1>23 IAs brasileiras<br>na mesma prova</h1>
+<p>Fiz 100 perguntas em português e repeti a prova mudando as alternativas de lugar. O Super-Carangas fez 73 pontos, um a mais que BRaia e S5-nano. O que acontece quando a resposta certa muda de letra?</p>
+<a href="?modelo=17&filtro=erros#consulta">Explorar os 38 itens em que a BRaia errou pelo menos uma vez →</a>
+<section><div class=line><h2>Compare os modelos</h2><select id=metric aria-label="Ordenar por"><option value=score>Acertos na 1ª rodada</option><option value=check>Acertos na 2ª rodada</option><option value=both>Acertos nas duas</option><option value=same>Mesmo conteúdo nas duas</option></select></div>
+<p id=info></p><div id=ranking></div><button id=expand>Ver todos os 23 modelos</button></section>
+<section id=consulta><h2>Confira cada resposta</h2>
+<div class=grid><label>Modelo<select id=modelo></select></label><label>Resultado<select id=filtro><option value=todas>Todos os itens</option><option value=erros>Errou em alguma</option><option value=um>Errou na primeira</option><option value=dois>Errou na segunda</option><option value=ambas>Errou nas duas</option><option value=repetiu>Repetiu o erro</option><option value=mudou>Mudou a resposta</option><option value=acertos>Acertou nas duas</option></select></label><label>Área<select id=area><option value="">Todas as áreas</option></select></label><label>Buscar item<input id=busca placeholder="Número ou palavra"></label></div>
+<div class=panel id=res></div><div class=line><strong id=count></strong><button id=copy>Copiar link deste recorte</button><button id=reset>Limpar filtros</button></div><div id=lista></div><button id=more>Mostrar mais 10</button></section>
+<section id=metodo><h2>Como foi feito</h2><p>São 4.600 escolhas de 23 versões locais, incluindo modelos-base e ajustados. O recorte considera desenvolvimento no Brasil ou participação brasileira, inclusive a equipe internacional do Tucano. Não é um censo.</p>
+<details open><summary>Por que duas rodadas?</summary><p>Na segunda, A passou para B, B para C, C para D e D para A. Comparei o texto das opções escolhidas. Uma resposta errada repetida conta como consistente. Na BRaia, das 78 escolhas mantidas, 62 estavam certas e 16 erradas. Em mais cinco itens, trocou um erro por outro.</p></details>
+<details><summary>Enunciado, execução e correção</summary><p>Usei texto puro, sem histórico, ferramentas ou exemplos. Cada item vale um ponto. São 25 gabaritos por letra. Sempre escolher A rende 25 pontos. Não houve juiz de IA.</p><code>Escolha a alternativa correta. Responda apenas com a letra A, B, C ou D.
+[pergunta]
+A) ...
+B) ...
+C) ...
+D) ...
+Resposta:</code><p>Windows, i7-13620H, 16 GB de RAM e RTX 4050 de 6 GB. Usei llama.cpp b13759 com saída restrita e temperatura zero em 21 versões. Para Pascal e IPORÉ, comparei os logits das quatro letras no PyTorch. Os pesos têm precisões distintas.</p></details>
+<details><summary>O que os resultados permitem concluir?</summary><p>As tarefas medem seleção entre alternativas. Código envolve ler trechos, sem programar um sistema. Modelos-base podem ter dificuldade com instruções. A segunda prova reutiliza as questões e uma única rotação. Não testa todas as ordens. Diferenças pequenas não demonstram superioridade geral. Após a publicação, estes itens devem ser tratados como material de desenvolvimento, sem validade de teste cego para quem treinar com eles.</p></details>
+<p><a href="https://github.com/Lob0Garou/benchmark-ia-br/blob/main/Respostas.csv">Todas as respostas</a> · <a href="https://github.com/Lob0Garou/benchmark-ia-br/blob/main/BRaia-erros.csv">Erros da BRaia</a> · <a href="https://github.com/Lob0Garou/benchmark-ia-br/blob/main/Versoes.csv">Arquivos e hashes</a></p></section>
+<script>
+const [rows,bank,second,areas]=/*DADOS*/;
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+let all=false,num=10;
+function rank(){let k=$('metric').value,r=[...rows].sort((a,b)=>b[k]-a[k]);$('info').textContent=(k==='same'?'Inclui erros repetidos. ':'')+'Pontos em 100 questões. Selecione um modelo para abrir as respostas.';$('ranking').innerHTML=r.slice(0,all?23:6).map(t=>'<button class=bar data-id="'+t.i+'"><small>'+(1+r.filter(x=>x[k]>t[k]).length)+'º</small><span>'+esc(t.name)+'</span><i><em style="width:'+t[k]+'%"></em></i><strong>'+t[k]+'</strong></button>').join('');$('expand').textContent=all?'Recolher':'Ver todos os 23 modelos'}
+$('expand').onclick=()=>{all=!all;rank()};$('metric').onchange=rank;rank()
+rows.forEach(t=>$('modelo').add(new Option(t.name,t.i)));areas.forEach(v=>$('area').add(new Option(v,v)));
+const params=new URLSearchParams(location.search),fields=['modelo','area','filtro','busca'];
+fields.forEach(k=>{if(params.has(k)){let d=$(k);d.value=params.get(k);if(d.selectedIndex===-1)d.selectedIndex=0}$(k).oninput=()=>draw()})
+function reset(){for(let k of fields.slice(1))$(k).value=k==='filtro'?'todas':'';draw()}
+$('ranking').onclick=e=>{let b=e.target.closest('button');if(b){$('modelo').value=b.dataset.id;reset();$('consulta').scrollIntoView()}}
+$('reset').onclick=reset;$('more').onclick=()=>draw(num+10)
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]+'#consulta');$('copy').textContent='Link copiado'}catch{$('copy').textContent='Copie o endereço da página'}}
+function draw(n=10){
+num=n;let t=rows.find(x=>x.i===+$('modelo').value),q=$('busca').value.trim().toLowerCase(),a=$('area').value;
+let p=new URLSearchParams;fields.forEach(k=>{if($(k).value)p.set(k,$(k).value)});if(location.protocol.startsWith('http'))history.replaceState(null,'','?'+p+location.hash);
+$('copy').textContent='Copiar link deste recorte';
+let ids=bank.map((_,i)=>i).filter(i=>(!a||bank[i].area===a)&&(!q||String(i+1)===q||bank[i].pergunta.toLowerCase().includes(q)));
+let u=i=>t.right[i],v=i=>t.alt[i],same=i=>bank[i].opcoes[t.a[i]]===second[i].opcoes[t.b[i]],both=i=>u(i)&&v(i);
+$('res').innerHTML='<div class=line><strong>'+esc(t.name)+' · '+(a||'Todas as áreas')+'</strong><a href="'+t.url+'">Página do modelo ↗</a></div><div class=grid>'+[u,v,both,same].map((f,j)=>'<span><b>'+ids.filter(f).length+'/'+ids.length+'</b>'+['Acertos na 1ª','Acertos na 2ª','Acertou ambas','Manteve a escolha'][j]+'</span>').join('')+'</div>';
+ids=ids.filter(i=>({todas:true,erros:!both(i),um:!u(i),dois:!v(i),ambas:!u(i)&&!v(i),repetiu:!u(i)&&same(i),mudou:!same(i),acertos:both(i)})[$('filtro').value]);
+$('count').textContent=ids.length+' de 100 questões';$('more').hidden=n>=ids.length;
+$('lista').innerHTML=ids.slice(0,n).map(i=>'<article><small>QUESTÃO '+(i+1)+' / '+bank[i].area+'</small><h3>'+esc(bank[i].pergunta)+'</h3>'+[bank,second].map((b,j)=>{let x=b[i],l=(j?t.b:t.a)[i],ok=l===x.gabarito;return '<div class="'+(ok?'ok':'bad')+'">'+(j+1)+'ª · '+(ok?'Acertou':'Errou')+' · '+l+') '+esc(x.opcoes[l])+'</div>'}).join('')+'<p><b>Gabarito</b> · '+esc(bank[i].opcoes[bank[i].gabarito])+'</p><details><summary>Alternativas nas duas ordens</summary>'+[bank,second].map((b,j)=>'<h4>'+(j+1)+'ª rodada</h4>'+Object.entries(b[i].opcoes).map(([l,s])=>l+') '+esc(s)+(l===b[i].gabarito?' ✓':'')).join('<br>')).join('')+'</details></article>').join('')}
+draw()
+</script></html>
+

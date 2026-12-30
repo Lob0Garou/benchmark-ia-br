@@ -1,0 +1,39 @@
+﻿Questão;Área;Enunciado;Resposta 1;Resposta 2;Gabarito;Errou nas duas
+3;Lógica;Qual o próximo termo se as diferenças aumentam de dois em dois? 3, 8, 15, 24, 35.;49;49;48;True
+4;Lógica;Três pessoas se cumprimentam duas a duas uma única vez. Depois chega uma quarta e cumprimenta todas. Quantos cumprimentos ao todo?;7;8;6;True
+6;Lógica;Só uma das três portas tem um prêmio. A placa A diz 'está em B', a B diz 'não está em B', a C diz 'está em A'. Só uma placa mente. Onde está?;C;Não se pode determinar;A;True
+7;Lógica;Num dado comum as faces opostas somam 7. A face superior mostra 2. Quanto somam as quatro laterais?;16;14;14;False
+9;Lógica;Um relógio atrasa 3 minutos por hora real. Acertado às 8h, o que marca às 13h do mesmo dia?;12h45;12h57;12h45;False
+10;Lógica;Duas moedas honestas são lançadas uma vez cada. Sabendo que saiu pelo menos uma cara, qual a chance de duas caras?;2/3;2/3;1/3;True
+11;Lógica;Hoje é terça. Que dia será daqui a 100 dias?;domingo;domingo;quinta;True
+12;Lógica;Uma fila tem 19 pessoas. Ivo é o sétimo a partir do fim. Qual sua posição a partir do início?;13ª;14ª;13ª;False
+13;Lógica;Considere os inteiros de 1 a 20. Quantos são múltiplos de 2 ou de 5, incluindo os de ambos?;14;12;12;False
+16;Código;Em Python 3, qual o valor de list(range(2,10,3))?;[3, 6, 9];[2, 5, 8];[2, 5, 8];False
+18;Código;Em JavaScript, qual o resultado de [1,2,3].map(x=>x*2).filter(x=>x>3).length?;0;0;2;True
+20;Código;Em Python, qual o valor de 'fortaleza'[1:5]?;rtal;rtal;orta;True
+22;Código;Em Python, quanto vale sum(i for i in range(6) if i%2)?;9;15;9;False
+28;Código;Uma pilha vazia recebe push(8), push(3), pop(), push(5). O que devolve o próximo pop()?;5;3;5;False
+30;Código;Em Python, qual o valor de len({1, True, 2, 2})?;3;3;2;True
+34;Português;Qual plural está correto?;cidadãos;cidadães;cidadãos;False
+41;Português;Qual opção preenche 'Se eu ___ amanhã, aviso' com o futuro do subjuntivo do verbo ver e objeto 'o filme'?;visse o filme;vir o filme;vir o filme;False
+42;Português;Em 'Ele entregou o livro à vizinha', qual pronome substitui apenas 'à vizinha' na norma-padrão?;a;a;lhe;True
+44;Português;Qual a separação silábica de 'saída'?;sa-í-da;saí-da;sa-í-da;False
+46;Matemática;Uma mochila de R$ 160 recebe desconto de 15%. Qual o preço final?;R$ 144;R$ 144;R$ 136;True
+47;Matemática;Qual o valor de 3 × (14 − 6) + 5?;29;33;29;False
+48;Matemática;Se 4x − 7 = 21, quanto vale x?;8;8;7;True
+49;Matemática;Uma torneira enche 18 litros em 3 minutos a vazão constante. Em quanto tempo enche 45 litros?;6 min 30 s;9 min;7 min 30 s;True
+51;Matemática;Um retângulo tem área 84 cm² e largura 7 cm. Qual o perímetro?;42 cm;42 cm;38 cm;True
+52;Matemática;Uma quantia aumenta 20% e depois diminui 20% sobre o novo valor. Qual a variação total?;queda de 2%;queda de 4%;queda de 4%;False
+53;Matemática;Qual fração equivale a 0,375?;5/8;5/8;3/8;True
+54;Matemática;Uma receita usa 250 g de farinha para 8 pães iguais. Quanto para 20 pães iguais?;750 g;750 g;625 g;True
+61;Brasil;Qual destes estados pertence à região Norte do Brasil?;Maranhão;Maranhão;Tocantins;True
+70;Leitura;'A sessão seria na terça. Por falta de energia, foi transferida para dois dias depois.' Em que dia ficou?;sexta;quinta;quinta;False
+74;Leitura;'O ônibus passa de meia em meia hora a partir das 6h. Sofia chegou às 6h31.' Qual o próximo horário previsto?;6h45;6h45;7h;True
+78;Instruções;Leia de trás para frente a sequência 4, 1, 8, 6. Qual é a segunda posição nessa leitura?;1;6;8;True
+79;Instruções;Use só as iniciais, na ordem, de 'Casa Amarela Sem Água'.;CASS;CASS;CASA;True
+81;Instruções;Ordene 34, 8, 12, 19 do maior para o menor e escolha o terceiro.;19;34;12;True
+83;Instruções;Ignore as vogais em 'planeta'. Qual consoante vem por último?;n;t;t;False
+84;Instruções;Selecione o primeiro múltiplo de 3 na sequência 4, 8, 15, 6, 9.;15;9;15;False
+85;Instruções;Substitua cada 'a' de 'banana' por 'o' e escolha o resultado.;bonono;bonon;bonono;False
+91;Evidência;Use apenas 'Kira comprou 3 cadernos iguais por R$ 27 ao todo, sem taxas'. Quanto custou cada um?;R$ 9;R$ 3;R$ 9;False
+95;Evidência;'O time Rubi empatou em 2 a 2 com o time Jade'. Quantos gols o Jade marcou nesse jogo?;Indeterminado;Indeterminado;2;True

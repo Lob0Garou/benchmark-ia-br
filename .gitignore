@@ -1,0 +1,6 @@
+__pycache__/
+*.gguf
+*.safetensors
+*.exe
+*.dll
+*.part
